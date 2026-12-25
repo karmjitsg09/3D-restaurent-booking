@@ -1,0 +1,384 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stage 1.1 — Floor Plan Validation (Industrial Urban Restaurant)</title>
+  <style>
+    :root { --bg:#f6f4f1; --ink:#1f2328; --muted:#5a6470; --line:#2f343a; --accent:#b85c38; --grid:#d8d2ca; }
+    body { margin:0; font-family: Inter, Segoe UI, Arial, sans-serif; color:var(--ink); background:var(--bg); }
+    .wrap { max-width: 1460px; margin: 24px auto; padding: 0 20px 32px; }
+    h1 { margin: 0 0 4px; font-size: 28px; }
+    p.lead { margin: 0 0 18px; color: var(--muted); line-height:1.45; }
+    .layout { display:grid; grid-template-columns: 1fr 390px; gap: 20px; align-items:start; }
+    .card { background:#fff; border:1px solid #ddd6cd; border-radius:10px; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+    .plan { padding: 16px; }
+    .meta { padding: 16px 18px; }
+    .meta h2 { font-size: 16px; margin: 0 0 10px; }
+    .meta h3 { font-size: 12px; margin: 14px 0 6px; color:#3f4650; text-transform:uppercase; letter-spacing:.04em; }
+    ul { margin: 6px 0 0 18px; padding:0; }
+    li { margin: 5px 0; font-size: 12px; line-height: 1.4; }
+    .kpi { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:10px 0 6px; }
+    .kpi div { background:#faf8f5; border:1px solid #ebe5dc; border-radius:8px; padding:8px 10px; }
+    .kpi .label { display:block; font-size:11px; color:var(--muted); }
+    .kpi .value { font-size:15px; font-weight:700; }
+    .note { font-size:12px; color:var(--muted); line-height:1.45; margin-top:10px; }
+    .legend { display:grid; grid-template-columns: 1fr 1fr; gap:6px 10px; margin-top:8px; }
+    .legend span { font-size:11px; display:flex; align-items:center; gap:8px; }
+    .sw { width:12px; height:12px; border-radius:2px; border:1px solid #777; display:inline-block; flex:0 0 12px; }
+    svg { width:100%; height:auto; display:block; background:#fcfbf9; border-radius:6px; }
+    .small { font-size:10px; fill:#555; }
+    .tiny { font-size:9px; fill:#666; }
+    .room-label { font-size:13px; font-weight:700; fill:#1f2328; }
+    .room-sub { font-size:10px; fill:#4c5560; }
+    .dim { font-size:10px; fill:#7a4a2f; font-weight:600; }
+    .door { stroke:#1e88e5; stroke-width:2.5; fill:none; }
+    .door-arc { stroke:#1e88e5; stroke-width:1; fill:none; stroke-dasharray:3 2; }
+    .window { stroke:#2e9b5f; stroke-width:3.5; }
+    .route { stroke:#d35400; stroke-width:2.2; fill:none; stroke-dasharray:7 5; marker-end:url(#arrow); }
+    .route-staff { stroke:#7b5ea7; stroke-width:2; fill:none; stroke-dasharray:5 4; marker-end:url(#arrow2); }
+    .north { fill:#222; font-size:12px; font-weight:700; }
+    table.matrix { width:100%; border-collapse:collapse; margin-top:8px; font-size:11px; }
+    table.matrix th, table.matrix td { border:1px solid #e6e0d8; padding:5px 6px; vertical-align:top; }
+    table.matrix th { background:#faf7f3; text-align:left; }
+    .pass { color:#1f7a3a; font-weight:700; }
+    .partial { color:#b36a00; font-weight:700; }
+    .not { color:#8a3a3a; font-weight:700; }
+    @media (max-width: 1150px) { .layout { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Stage 1.1 — Architectural Review & Finalization</h1>
+    <p class="lead">Industrial Urban Restaurant &bull; 25 m × 18 m (450 m²) &bull; South entrance at bottom (Z=0) &bull; Revised draft for explicit approval. <strong>No Stage 2 work started.</strong></p>
+    <div class="layout">
+      <div class="card plan">
+        <svg viewBox="0 0 1320 980" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Revised restaurant floor plan">
+          <defs>
+            <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#d35400"/></marker>
+            <marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#7b5ea7"/></marker>
+            <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+              <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ece7df" stroke-width="1"/>
+            </pattern>
+          </defs>
+          <!-- Scale: 40px = 1m. Building origin (X=0,Z=18) at (140,90). sx=140+X*40; sy=90+(18-Z)*40 -->
+          <rect x="140" y="90" width="1000" height="720" fill="url(#grid)" />
+          <rect x="140" y="90" width="1000" height="720" fill="none" stroke="#2f343a" stroke-width="8" />
+
+          <!-- ROOM FILLS -->
+          <rect x="140" y="610" width="200" height="200" fill="#e8eef7" stroke="#7a8796" stroke-width="2"/> <!-- I -->
+          <rect x="340" y="610" width="240" height="200" fill="#fff3e3" stroke="#c89b5d" stroke-width="2"/> <!-- G -->
+          <rect x="580" y="610" width="160" height="200" fill="#f7efe8" stroke="#c89b5d" stroke-width="2"/> <!-- H -->
+          <rect x="740" y="610" width="400" height="200" fill="#eef7ee" stroke="#7aa07a" stroke-width="2"/> <!-- F -->
+          <rect x="140" y="290" width="680" height="320" fill="#f7f4ef" stroke="#9a8f80" stroke-width="2"/> <!-- A -->
+          <rect x="820" y="290" width="320" height="320" fill="#f3ecf7" stroke="#9a7fb0" stroke-width="2"/> <!-- E -->
+          <rect x="140" y="90"  width="400" height="200" fill="#fbeeee" stroke="#c27b7b" stroke-width="2"/> <!-- B -->
+          <rect x="540" y="90"  width="160" height="200" fill="#f6f0ea" stroke="#b08a76" stroke-width="2"/> <!-- C -->
+          <rect x="700" y="90"  width="120" height="200" fill="#f2f2f2" stroke="#8e8e8e" stroke-width="2"/> <!-- D -->
+          <rect x="820" y="90"  width="320" height="200" fill="#efeaf6" stroke="#7b6a96" stroke-width="2"/> <!-- J -->
+
+          <!-- INTERIOR PARTITIONS / WALL SEGMENTS -->
+          <!-- Front band partitions (Z=5 line, y=610) -->
+          <line x1="340" y1="610" x2="400" y2="610" stroke="#2f343a" stroke-width="5"/> <!-- G left wall segment -->
+          <line x1="520" y1="610" x2="580" y2="610" stroke="#2f343a" stroke-width="5"/> <!-- G/H between D-INT-01/03 -->
+          <line x1="612" y1="610" x2="668" y2="610" stroke="#2f343a" stroke-width="5"/> <!-- H before D-INT-03 -->
+          <!-- D-INT-03 opening X11.8-14.2 => sx 612-708 -->
+          <line x1="708" y1="610" x2="740" y2="610" stroke="#2f343a" stroke-width="5"/>
+          <!-- D-INT-01 opening X6.5-9.5 => sx 400-520 -->
+
+          <!-- Waiting/Window partition (X=15, x=740) with D-INT-02 opening Z1.2-4.0 => sy 650 to 762 -->
+          <line x1="740" y1="610" x2="740" y2="650" stroke="#2f343a" stroke-width="5"/>
+          <line x1="740" y1="762" x2="740" y2="810" stroke="#2f343a" stroke-width="5"/>
+
+          <!-- Main/Private partition (X=17, x=820) with D-INT-04 opening Z7.5-10.5 => sy 390 to 510 -->
+          <line x1="820" y1="290" x2="820" y2="390" stroke="#2f343a" stroke-width="5"/>
+          <line x1="820" y1="510" x2="820" y2="610" stroke="#2f343a" stroke-width="5"/>
+
+          <!-- BOH vertical partitions -->
+          <line x1="540" y1="90" x2="540" y2="290" stroke="#2f343a" stroke-width="5"/>
+          <line x1="700" y1="90" x2="700" y2="290" stroke="#2f343a" stroke-width="5"/>
+          <line x1="820" y1="90" x2="820" y2="290" stroke="#2f343a" stroke-width="5"/>
+
+          <!-- Kitchen south wall (Z=13, y=290) with D-INT-06 pass X3-5 (260-340) and D-INT-05 door X8.5-9.5 (480-520) -->
+          <line x1="140" y1="290" x2="260" y2="290" stroke="#2f343a" stroke-width="5"/>
+          <line x1="340" y1="290" x2="480" y2="290" stroke="#2f343a" stroke-width="5"/>
+          <line x1="520" y1="290" x2="540" y2="290" stroke="#2f343a" stroke-width="5"/>
+
+          <!-- RESTROOM INTERNAL LAYOUT (Zone I) -->
+          <!-- Vestibule/access zone north side Z4.74 to Z3.9 approx => y 610 to 654 -->
+          <line x1="140" y1="654" x2="340" y2="654" stroke="#7a8796" stroke-width="3"/> <!-- partition line at Z3.9 -->
+          <!-- WC-1 compartment west: X0.2-2.45, Z0.2-3.9 => sx 148-238, sy 654-802 -->
+          <rect x="148" y="654" width="90" height="148" fill="#eef4fb" stroke="#7a8796" stroke-width="2"/>
+          <!-- WC-2 compartment east: X2.55-4.74, Z0.2-3.9 => sx 242-330, sy 654-802 -->
+          <rect x="242" y="654" width="88" height="148" fill="#eef4fb" stroke="#7a8796" stroke-width="2"/>
+          <!-- Basin symbols -->
+          <rect x="170" y="660" width="30" height="14" rx="3" fill="#d7e6f5" stroke="#6f8aa6" stroke-width="1"/>
+          <rect x="275" y="660" width="30" height="14" rx="3" fill="#d7e6f5" stroke="#6f8aa6" stroke-width="1"/>
+          <!-- WC symbols -->
+          <ellipse cx="193" cy="760" rx="10" ry="14" fill="#d7e6f5" stroke="#6f8aa6" stroke-width="1"/>
+          <rect x="183" y="774" width="20" height="10" rx="2" fill="#d7e6f5" stroke="#6f8aa6" stroke-width="1"/>
+          <ellipse cx="286" cy="760" rx="10" ry="14" fill="#d7e6f5" stroke="#6f8aa6" stroke-width="1"/>
+          <rect x="276" y="774" width="20" height="10" rx="2" fill="#d7e6f5" stroke="#6f8aa6" stroke-width="1"/>
+          <!-- Turning circle 1500mm in WC-1 (radius 0.75m = 30px) center at X1.35,Z2.0 => sx 194, sy 730 -->
+          <circle cx="193" cy="720" r="30" fill="none" stroke="#1e88e5" stroke-width="1" stroke-dasharray="4 3"/>
+          <text x="193" y="723" text-anchor="middle" class="tiny" fill="#1e88e5">1500mm</text>
+          <text x="193" y="733" text-anchor="middle" class="tiny" fill="#1e88e5">turning</text>
+          <!-- Restroom labels -->
+          <text x="193" y="688" text-anchor="middle" class="tiny">WC-1</text>
+          <text x="286" y="688" text-anchor="middle" class="tiny">WC-2</text>
+          <text x="240" y="640" text-anchor="middle" class="tiny">Vestibule / wash access</text>
+
+          <!-- DOORS / OPENINGS (blue) -->
+          <!-- D-ENT-01 main entrance X7-9 Z0 -->
+          <line x1="420" y1="810" x2="500" y2="810" class="door" />
+          <path d="M420 810 A80 80 0 0 0 500 730" class="door-arc" />
+          <path d="M500 810 A80 80 0 0 1 420 730" class="door-arc" />
+          <text x="430" y="838" class="small" fill="#1e88e5">D-ENT-01 2.0m (double)</text>
+
+          <!-- D-INT-01 opening X6.5-9.5 Z5 -->
+          <line x1="400" y1="610" x2="520" y2="610" stroke="#1e88e5" stroke-width="2.5" stroke-dasharray="8 4" fill="none"/>
+          <text x="425" y="602" class="small" fill="#1e88e5">D-INT-01 3.0m</text>
+
+          <!-- D-INT-02 opening X15 Z1.2-4.0 -->
+          <line x1="740" y1="650" x2="740" y2="762" stroke="#1e88e5" stroke-width="2.5" stroke-dasharray="8 4" fill="none"/>
+          <text x="746" y="712" class="small" fill="#1e88e5">D-02</text>
+
+          <!-- D-INT-03 opening X11.8-14.2 Z5 -->
+          <line x1="612" y1="610" x2="708" y2="610" stroke="#1e88e5" stroke-width="2.5" stroke-dasharray="8 4" fill="none"/>
+          <text x="632" y="602" class="small" fill="#1e88e5">D-INT-03 2.4m</text>
+
+          <!-- D-INT-04 opening X17 Z7.5-10.5 with screen indication -->
+          <line x1="820" y1="390" x2="820" y2="510" stroke="#1e88e5" stroke-width="2.5" stroke-dasharray="8 4" fill="none"/>
+          <line x1="816" y1="395" x2="824" y2="405" stroke="#8a6d3b" stroke-width="1.5"/>
+          <line x1="816" y1="415" x2="824" y2="425" stroke="#8a6d3b" stroke-width="1.5"/>
+          <line x1="816" y1="435" x2="824" y2="445" stroke="#8a6d3b" stroke-width="1.5"/>
+          <line x1="816" y1="455" x2="824" y2="465" stroke="#8a6d3b" stroke-width="1.5"/>
+          <line x1="816" y1="475" x2="824" y2="485" stroke="#8a6d3b" stroke-width="1.5"/>
+          <line x1="816" y1="495" x2="824" y2="505" stroke="#8a6d3b" stroke-width="1.5"/>
+          <text x="828" y="452" class="small" fill="#8a6d3b">D-INT-04 3.0m</text>
+          <text x="828" y="464" class="tiny" fill="#8a6d3b">steel+glass screen</text>
+
+          <!-- D-INT-05 service door X8.5-9.5 Z13 -->
+          <line x1="480" y1="290" x2="520" y2="290" class="door" />
+          <path d="M480 290 A40 40 0 0 0 520 250" class="door-arc" />
+          <text x="470" y="282" class="small" fill="#1e88e5">D-05</text>
+
+          <!-- D-INT-06 pass X3-5 Z13 -->
+          <line x1="260" y1="290" x2="340" y2="290" stroke="#1e88e5" stroke-width="3" stroke-dasharray="6 3" fill="none"/>
+          <text x="270" y="282" class="small" fill="#1e88e5">D-INT-06 food pass 2.0m</text>
+
+          <!-- Staff doors -->
+          <line x1="540" y1="214" x2="540" y2="250" class="door" />
+          <text x="545" y="236" class="small" fill="#1e88e5">D-07</text>
+          <line x1="700" y1="214" x2="700" y2="250" class="door" />
+          <text x="705" y="236" class="small" fill="#1e88e5">D-08</text>
+          <line x1="820" y1="214" x2="820" y2="250" class="door" />
+          <text x="825" y="236" class="small" fill="#1e88e5">D-09</text>
+
+          <!-- Restroom doors D-INT-10/11 at Z5 (y=610), D-INT-12/13 at Z3.9 (y=654) -->
+          <line x1="188" y1="610" x2="224" y2="610" class="door" />
+          <text x="186" y="602" class="small" fill="#1e88e5">D-10</text>
+          <line x1="256" y1="610" x2="292" y2="610" class="door" />
+          <text x="262" y="602" class="small" fill="#1e88e5">D-11</text>
+          <line x1="188" y1="654" x2="224" y2="654" class="door" />
+          <text x="186" y="650" class="tiny" fill="#1e88e5">D-12</text>
+          <line x1="256" y1="654" x2="292" y2="654" class="door" />
+          <text x="262" y="650" class="tiny" fill="#1e88e5">D-13</text>
+
+          <!-- External exits -->
+          <line x1="1140" y1="170" x2="1140" y2="210" class="door" />
+          <text x="1060" y="194" class="small" fill="#1e88e5">D-EXT-02 rear exit</text>
+          <line x1="180" y1="90" x2="220" y2="90" class="door" />
+          <text x="166" y="82" class="small" fill="#1e88e5">D-EXT-03 delivery (opt.)</text>
+
+          <!-- WINDOWS (green) -->
+          <line x1="772" y1="810" x2="844" y2="810" class="window"/>
+          <line x1="876" y1="810" x2="948" y2="810" class="window"/>
+          <line x1="980" y1="810" x2="1052" y2="810" class="window"/>
+          <line x1="1068" y1="810" x2="1124" y2="810" class="window"/>
+          <text x="900" y="834" class="small" fill="#2e9b5f">W-01..W-04 south windows (window dining)</text>
+          <line x1="1140" y1="690" x2="1140" y2="770" class="window"/>
+          <text x="1150" y="735" class="small" fill="#2e9b5f">W-05</text>
+          <line x1="1140" y1="470" x2="1140" y2="550" class="window"/>
+          <text x="1150" y="515" class="small" fill="#2e9b5f">W-06</text>
+          <line x1="1140" y1="350" x2="1140" y2="430" class="window"/>
+          <text x="1150" y="395" class="small" fill="#2e9b5f">W-07</text>
+          <line x1="508" y1="810" x2="572" y2="810" class="window"/>
+          <text x="508" y="834" class="small" fill="#2e9b5f">W-08 (opt.)</text>
+
+          <!-- TABLE INDICATORS (planning only, not detailed geometry) -->
+          <g fill="#d7c9b8" stroke="#8b6a4f" stroke-width="1">
+            <!-- T01 2p 0.8x0.8 center (2.0,7.2) => sx 220 sy 522 -->
+            <rect x="204" y="506" width="32" height="32" rx="2"/><text x="220" y="526" text-anchor="middle" class="tiny">T01</text>
+            <!-- T02 2p (2.0,10.8) => 220,378 -->
+            <rect x="204" y="362" width="32" height="32" rx="2"/><text x="220" y="382" text-anchor="middle" class="tiny">T02</text>
+            <!-- T03 4p 1.2x0.8 (4.6,7.2) => 324,522 -->
+            <rect x="300" y="506" width="48" height="32" rx="2"/><text x="324" y="526" text-anchor="middle" class="tiny">T03</text>
+            <!-- T04 4p (7.2,7.2) => 428,522 -->
+            <rect x="404" y="506" width="48" height="32" rx="2"/><text x="428" y="526" text-anchor="middle" class="tiny">T04</text>
+            <!-- T05 4p (9.8,7.2) => 532,522 -->
+            <rect x="508" y="506" width="48" height="32" rx="2"/><text x="532" y="526" text-anchor="middle" class="tiny">T05</text>
+            <!-- T06 4p (4.6,10.8) => 324,378 -->
+            <rect x="300" y="362" width="48" height="32" rx="2"/><text x="324" y="382" text-anchor="middle" class="tiny">T06</text>
+            <!-- T07 4p (7.2,10.8) => 428,378 -->
+            <rect x="404" y="362" width="48" height="32" rx="2"/><text x="428" y="382" text-anchor="middle" class="tiny">T07</text>
+            <!-- T08 4p (9.8,10.8) => 532,378 -->
+            <rect x="508" y="362" width="48" height="32" rx="2"/><text x="532" y="382" text-anchor="middle" class="tiny">T08</text>
+            <!-- T09 4p (17.8,2.6) => 852,706 -->
+            <rect x="828" y="690" width="48" height="32" rx="2"/><text x="852" y="710" text-anchor="middle" class="tiny">T09</text>
+            <!-- T10 4p (21.4,2.6) => 996,706 -->
+            <rect x="972" y="690" width="48" height="32" rx="2"/><text x="996" y="710" text-anchor="middle" class="tiny">T10</text>
+            <!-- T11 6p 1.8x0.9 (20.6,7.6) => 964,506 -->
+            <rect x="928" y="488" width="72" height="36" rx="2"/><text x="964" y="510" text-anchor="middle" class="tiny">T11</text>
+            <!-- T12 6p (20.6,10.8) => 964,378 -->
+            <rect x="928" y="360" width="72" height="36" rx="2"/><text x="964" y="382" text-anchor="middle" class="tiny">T12</text>
+          </g>
+          <text x="420" y="565" text-anchor="middle" class="tiny" fill="#8b6a4f">Indicative table positions only (Stage 2 detailed placement)</text>
+
+          <!-- GUEST CIRCULATION (orange) -->
+          <path d="M460 800 L460 700 L460 620 L460 560 L320 520" class="route" />
+          <path d="M460 620 L660 620 L660 700 L790 700" class="route" />
+          <path d="M660 560 L660 500 L900 500 L900 450" class="route" />
+          <text x="468" y="742" class="small" fill="#d35400">guest entry</text>
+          <text x="675" y="548" class="small" fill="#d35400">guest circulation</text>
+
+          <!-- STAFF CIRCULATION (purple) -->
+          <path d="M500 320 L500 240 L560 240 L720 240 L840 240 L1000 240 L1000 190 L1125 190" class="route-staff" />
+          <path d="M300 300 L300 240 L200 240 L200 105" class="route-staff" />
+          <text x="860" y="228" class="small" fill="#7b5ea7">staff/service/egress route</text>
+          <text x="206" y="150" class="small" fill="#7b5ea7">delivery</text>
+
+          <!-- ROOM LABELS -->
+          <text x="240" y="705" text-anchor="middle" class="room-label">I. Restrooms</text>
+          <text x="240" y="720" text-anchor="middle" class="room-sub">5 × 5 m (25 m²) • 2 compartments + vestibule</text>
+          <text x="240" y="796" text-anchor="middle" class="tiny" fill="#666">Accessible-candidate WC-1 (planning only)</text>
+
+          <text x="460" y="700" text-anchor="middle" class="room-label">G. Reception</text>
+          <text x="460" y="718" text-anchor="middle" class="room-sub">6 × 5 m (30 m²)</text>
+          <text x="460" y="732" text-anchor="middle" class="room-sub">check-in + branding wall</text>
+
+          <text x="660" y="700" text-anchor="middle" class="room-label">H. Waiting</text>
+          <text x="660" y="718" text-anchor="middle" class="room-sub">4 × 5 m (20 m²)</text>
+
+          <text x="940" y="650" text-anchor="middle" class="room-label">F. Window-side Dining</text>
+          <text x="940" y="668" text-anchor="middle" class="room-sub">10 × 5 m (50 m²) • T09–T10 (4p)</text>
+          <text x="940" y="682" text-anchor="middle" class="room-sub">south/east windows</text>
+
+          <text x="480" y="430" text-anchor="middle" class="room-label">A. Main Dining Hall</text>
+          <text x="480" y="450" text-anchor="middle" class="room-sub">17 × 8 m (136 m²) • T01–T08 (2p/4p) • 28 seats</text>
+          <text x="480" y="466" text-anchor="middle" class="room-sub">open layout, clear circulation, visual link to reception</text>
+
+          <text x="980" y="430" text-anchor="middle" class="room-label">E. Private Dining</text>
+          <text x="980" y="450" text-anchor="middle" class="room-sub">8 × 8 m (64 m²) • T11–T12 (6p)</text>
+          <text x="980" y="466" text-anchor="middle" class="room-sub">semi-private, steel+glass screen at D-INT-04</text>
+
+          <text x="340" y="170" text-anchor="middle" class="room-label">B. Kitchen</text>
+          <text x="340" y="188" text-anchor="middle" class="room-sub">10 × 5 m (50 m²)</text>
+          <text x="340" y="204" text-anchor="middle" class="room-sub">prep/cook/service pass + delivery</text>
+
+          <text x="620" y="170" text-anchor="middle" class="room-label">C. Service</text>
+          <text x="620" y="188" text-anchor="middle" class="room-sub">4 × 5 m (20 m²)</text>
+          <text x="620" y="204" text-anchor="middle" class="room-sub">utility/staff</text>
+
+          <text x="760" y="170" text-anchor="middle" class="room-label">D. Storage/Office</text>
+          <text x="760" y="188" text-anchor="middle" class="room-sub">3 × 5 m (15 m²)</text>
+
+          <text x="980" y="170" text-anchor="middle" class="room-label">J. BOH Corridor / Staff Support</text>
+          <text x="980" y="188" text-anchor="middle" class="room-sub">8 × 5 m (40 m²) • APPROVED</text>
+          <text x="980" y="204" text-anchor="middle" class="room-sub">rear egress + staff circulation buffer</text>
+
+          <!-- DIMENSIONS -->
+          <line x1="140" y1="860" x2="1140" y2="860" stroke="#b85c38" stroke-width="1.5"/>
+          <line x1="140" y1="850" x2="140" y2="870" stroke="#b85c38" stroke-width="1.5"/>
+          <line x1="1140" y1="850" x2="1140" y2="870" stroke="#b85c38" stroke-width="1.5"/>
+          <text x="640" y="882" text-anchor="middle" class="dim">25.0 m (overall width, X 0–25)</text>
+          <line x1="90" y1="90" x2="90" y2="810" stroke="#b85c38" stroke-width="1.5"/>
+          <line x1="80" y1="90" x2="100" y2="90" stroke="#b85c38" stroke-width="1.5"/>
+          <line x1="80" y1="810" x2="100" y2="810" stroke="#b85c38" stroke-width="1.5"/>
+          <text x="72" y="455" text-anchor="middle" class="dim" transform="rotate(-90 72 455)">18.0 m (overall depth, Z 0–18)</text>
+
+          <!-- band dimensions -->
+          <text x="1185" y="190" text-anchor="middle" class="dim" transform="rotate(-90 1185 190)">5.0 m BOH band</text>
+          <text x="1185" y="450" text-anchor="middle" class="dim" transform="rotate(-90 1185 450)">8.0 m dining band</text>
+          <text x="1185" y="710" text-anchor="middle" class="dim" transform="rotate(-90 1185 710)">5.0 m front band</text>
+          <text x="480" y="606" text-anchor="middle" class="dim">Main Dining 17.0 m</text>
+          <text x="980" y="606" text-anchor="middle" class="dim">Private 8.0 m</text>
+
+          <!-- North arrow -->
+          <circle cx="1235" cy="120" r="28" fill="#fff" stroke="#333" stroke-width="1.5"/>
+          <path d="M1235 98 L1243 126 L1235 120 L1227 126 Z" fill="#222"/>
+          <text x="1235" y="145" text-anchor="middle" class="north">N (+Z)</text>
+          <text x="1235" y="160" text-anchor="middle" class="small">S entrance side</text>
+          <text x="1258" y="124" class="small">E (+X)</text>
+
+          <!-- Exterior labels -->
+          <text x="640" y="60" text-anchor="middle" class="small">NORTH WALL (Z = 18) — D-EXT-03 delivery</text>
+          <text x="640" y="915" text-anchor="middle" class="small">SOUTH WALL / MAIN ENTRANCE SIDE (Z = 0) — D-ENT-01</text>
+          <text x="40" y="80" class="small">WEST (X=0)</text>
+          <text x="1085" y="80" class="small">EAST (X=25)</text>
+        </svg>
+      </div>
+
+      <div class="card meta">
+        <h2>Stage 1.1 Validation Summary</h2>
+        <div class="kpi">
+          <div><span class="label">Footprint</span><span class="value">25 × 18 m</span></div>
+          <div><span class="label">Total area</span><span class="value">450 m²</span></div>
+          <div><span class="label">Tables / seats</span><span class="value">12 / 48</span></div>
+          <div><span class="label">Status</span><span class="value">Review draft</span></div>
+        </div>
+
+        <h3>Approved decisions included</h3>
+        <ul>
+          <li>Zone J approved as BOH Corridor / Staff Support.</li>
+          <li>D-INT-06 food pass approved.</li>
+          <li>D-EXT-03 north delivery door approved.</li>
+          <li>D-INT-04 3.0m opening + steel/glass privacy screen approved.</li>
+          <li>All 12 tables/capacities preserved.</li>
+          <li>25×18m footprint preserved.</li>
+        </ul>
+
+        <h3>Key checks (planning)</h3>
+        <ul>
+          <li><span class="pass">PASS</span> — Zones/areas/footprint reconciled (450 m²).</li>
+          <li><span class="pass">PASS</span> — Guest circulation continuous to all dining zones.</li>
+          <li><span class="pass">PASS</span> — Staff route independent (Kitchen→Service→Storage→BOH→exit).</li>
+          <li><span class="pass">PASS</span> — Restroom internal layout shown (2 WCs + vestibule).</li>
+          <li><span class="partial">PARTIAL</span> — Door swings assigned; Blender/detail verification pending.</li>
+          <li><span class="partial">PARTIAL</span> — WC-1 turning circle shown (1500mm target) but not code-verified.</li>
+          <li><span class="not">NOT TESTED</span> — Accessibility/fire/building-code compliance.</li>
+        </ul>
+
+        <h3>Validation matrix (condensed)</h3>
+        <table class="matrix">
+          <tr><th>Item</th><th>Status</th></tr>
+          <tr><td>Footprint / zones / area</td><td class="pass">PASS</td></tr>
+          <tr><td>Guest circulation</td><td class="pass">PASS</td></tr>
+          <tr><td>Staff circulation / BOH chain</td><td class="pass">PASS</td></tr>
+          <tr><td>Restroom layout shown</td><td class="pass">PASS</td></tr>
+          <tr><td>Chair access (planning)</td><td class="pass">PASS</td></tr>
+          <tr><td>Door swing conflicts</td><td class="partial">PARTIAL</td></tr>
+          <tr><td>Exit obstruction/detail</td><td class="partial">PARTIAL</td></tr>
+          <tr><td>Accessibility compliance</td><td class="not">NOT TESTED</td></tr>
+          <tr><td>Fire/building-code compliance</td><td class="not">NOT TESTED</td></tr>
+          <tr><td>Blender blockout / GLB</td><td class="not">NOT TESTED</td></tr>
+        </table>
+
+        <h3>Legend</h3>
+        <div class="legend">
+          <span><i class="sw" style="background:#f7f4ef"></i>Main Dining</span>
+          <span><i class="sw" style="background:#f3ecf7"></i>Private Dining</span>
+          <span><i class="sw" style="background:#eef7ee"></i>Window Dining</span>
+          <span><i class="sw" style="background:#fbeeee"></i>Kitchen</span>
+          <span><i class="sw" style="background:#fff3e3"></i>Reception</span>
+          <span><i class="sw" style="background:#e8eef7"></i>Restrooms</span>
+          <span><i class="sw" style="background:#efeaf6"></i>BOH Corridor</span>
+          <span><i class="sw" style="background:#fff;border-color:#1e88e5"></i>Door/opening</span>
+        </div>
+
+        <p class="note"><strong>Boundary:</strong> This is Stage 1.1 documentation only. No Blender model, no GLB export, no booking app/DB/deployment changes. Unverified regulatory items are explicitly marked NOT TESTED.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,29 @@
+﻿{
+  "stage": "stage-2-blockout",
+  "project": "Industrial Urban Restaurant",
+  "footprint_m": {"x": 25.0, "z": 18.0, "area_m2": 450.0},
+  "approved_decisions": {
+    "D-INT-01_m": 3.0,
+    "restroom_layout": "two-compartment planning arrangement (no accessibility compliance claimed)",
+    "table_positions": "indicative starting positions; preserved count/capacity",
+    "D-INT-04": "3.0m opening with industrial steel + glass privacy screen (blockout)",
+    "D-INT-06": "approved food pass",
+    "D-EXT-03": "approved north delivery door",
+    "zone_j": "BOH Corridor / Staff Support"
+  },
+  "tables": [
+    {"table_id":"T01","object_name":"table_T01","seating_capacity":2,"zone":"MainDining","position":{"x":2.0,"y":0.0,"z":7.2},"rotation_deg":{"x":0,"y":0,"z":0},"dimensions_m":{"width":0.8,"depth":0.8,"height":0.75}},
+    {"table_id":"T02","object_name":"table_T02","seating_capacity":2,"zone":"MainDining","position":{"x":2.0,"y":0.0,"z":10.8},"rotation_deg":{"x":0,"y":0,"z":0},"dimensions_m":{"width":0.8,"depth":0.8,"height":0.75}},
+    {"table_id":"T03","object_name":"table_T03","seating_capacity":4,"zone":"MainDining","position":{"x":4.6,"y":0.0,"z":7.2},"rotation_deg":{"x":0,"y":0,"z":0},"dimensions_m":{"width":1.2,"depth":0.8,"height":0.75}},
+    {"table_id":"T04","object_name":"table_T04","seating_capacity":4,"zone":"MainDining","position":{"x":7.2,"y":0.0,"z":7.2},"rotation_deg":{"x":0,"y":0,"z":0},"dimensions_m":{"width":1.2,"depth":0.8,"height":0.75}},
+    {"table_id":"T05","object_name":"table_T05","seating_capacity":4,"zone":"MainDining","position":{"x":9.8,"y":0.0,"z":7.2},"rotation_deg":{"x":0,"y":0,"z":0},"dimensions_m":{"width":1.2,"depth":0.8,"height":0.75}},
+    {"table_id":"T06","object_name":"table_T06","seating_capacity":4,"zone":"MainDining","position":{"x":4.6,"y":0.0,"z":10.8},"rotation_deg":{"x":0,"y":0,"z":0},"dimensions_m":{"width":1.2,"depth":0.8,"height":0.75}},
+    {"table_id":"T07","object_name":"table_T07","seating_capacity":4,"zone":"MainDining","position":{"x":7.2,"y":0.0,"z":10.8},"rotation_deg":{"x":0,"y":0,"z":0},"dimensions_m":{"width":1.2,"depth":0.8,"height":0.75}},
+    {"table_id":"T08","object_name":"table_T08","seating_capacity":4,"zone":"MainDining","position":{"x":9.8,"y":0.0,"z":10.8},"rotation_deg":{"x":0,"y":0,"z":0},"dimensions_m":{"width":1.2,"depth":0.8,"height":0.75}},
+    {"table_id":"T09","object_name":"table_T09","seating_capacity":4,"zone":"WindowDining","position":{"x":17.8,"y":0.0,"z":2.6},"rotation_deg":{"x":0,"y":0,"z":0},"dimensions_m":{"width":1.2,"depth":0.8,"height":0.75}},
+    {"table_id":"T10","object_name":"table_T10","seating_capacity":4,"zone":"WindowDining","position":{"x":21.4,"y":0.0,"z":2.6},"rotation_deg":{"x":0,"y":0,"z":0},"dimensions_m":{"width":1.2,"depth":0.8,"height":0.75}},
+    {"table_id":"T11","object_name":"table_T11","seating_capacity":6,"zone":"PrivateDining","position":{"x":20.6,"y":0.0,"z":7.6},"rotation_deg":{"x":0,"y":0,"z":0},"dimensions_m":{"width":1.8,"depth":0.9,"height":0.75}},
+    {"table_id":"T12","object_name":"table_T12","seating_capacity":6,"zone":"PrivateDining","position":{"x":20.6,"y":0.0,"z":10.8},"rotation_deg":{"x":0,"y":0,"z":0},"dimensions_m":{"width":1.8,"depth":0.9,"height":0.75}}
+  ],
+  "totals": {"table_count": 12, "seats": 48}
+}

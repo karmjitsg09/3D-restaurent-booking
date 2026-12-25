@@ -1,0 +1,33 @@
+{
+  "stage": "stage-2-correction",
+  "purpose": "Verified read-only backups taken before Stage 2 correction implementation",
+  "created": "2026-12-23",
+  "verification_method": "SHA-256 hash and byte-length equality of original vs backup",
+  "backups": [
+    {
+      "asset": "original_blend",
+      "original": "blender/restaurant_stage2_blockout.blend",
+      "backup": "blender/backups/restaurant_stage2_blockout.pre-correction.blend",
+      "bytes": 1683029,
+      "sha256": "3CA98E14D236081EA85A0FF117EDB31587B885A82CFED00BBBB33B357B7002D2",
+      "match": true
+    },
+    {
+      "asset": "original_generation_script",
+      "original": "blender/scripts/stage2_blockout.py",
+      "backup": "blender/scripts/backups/stage2_blockout.pre-correction.py",
+      "bytes": 32280,
+      "sha256": "FF858C254E2B79865E1B42B600610C7BCA5A78850344CA078825B77598485925",
+      "match": true
+    }
+  ],
+  "preserved_original_evidence": {
+    "renders": "docs/stage-2/renders/ (unchanged; corrected renders written to docs/stage-2/renders_corrected/)",
+    "verification_json": "docs/stage-2/blender-verification.json (unchanged; new verification in docs/stage-2/corrected_evidence/)",
+    "table_metadata": "docs/stage-2/restaurant-tables.blockout.json (unchanged; new metadata in docs/stage-2/corrected_evidence/)",
+    "summary": "docs/stage-2/blockout-summary.json (unchanged; new summary in docs/stage-2/corrected_evidence/)",
+    "report": "docs/stage-2/stage-2-blockout-report.md (unchanged)",
+    "audit": "docs/stage-2/STAGE_2_INDEPENDENT_AUDIT.md (unchanged)",
+    "plan": "docs/stage-2/STAGE_2_CORRECTION_PLAN.md (unchanged)"
+  }
+}

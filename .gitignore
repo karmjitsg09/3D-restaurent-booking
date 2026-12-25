@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Generated / runtime
+server/restaurant.db
+web/dist/
+*.log
+.quit.blend
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+~$
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Environment
+.env
+.env.local

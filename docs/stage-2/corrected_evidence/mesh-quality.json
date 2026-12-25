@@ -1,0 +1,2170 @@
+{
+  "boolean_affected_objects": [
+    "int_z13_pass_segment",
+    "wall_ext_east",
+    "wall_ext_north",
+    "wall_ext_south"
+  ],
+  "before_cleanup": [
+    {
+      "object": "D-ENT-01_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-EXT-02_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-EXT-03_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-INT-04_post_10.5",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-INT-04_post_7.5",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-INT-04_post_8.5",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-INT-04_post_9.5",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-INT-04_screen_panel_1",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-INT-04_screen_panel_3",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-INT-05_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-INT-06_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-INT-07_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-INT-08_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-INT-09_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-INT-10_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-INT-11_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-INT-12_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-INT-13_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "W-01_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "W-02_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "W-03_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "W-04_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "W-05_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "W-06_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "W-07_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "W-08_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "ceiling_slab_blockout",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T01_01",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T01_02",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T02_01",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T02_02",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T03_01",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T03_02",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T03_03",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T03_04",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T04_01",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T04_02",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T04_03",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T04_04",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T05_01",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T05_02",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T05_03",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T05_04",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T06_01",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T06_02",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T06_03",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T06_04",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T07_01",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T07_02",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T07_03",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T07_04",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T08_01",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T08_02",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T08_03",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T08_04",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T09_01",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T09_02",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T09_03",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T09_04",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T10_01",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T10_02",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T10_03",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T10_04",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T11_01",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T11_02",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T11_03",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T11_04",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T11_05",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T11_06",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T12_01",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T12_02",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T12_03",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T12_04",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T12_05",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T12_06",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "floor_slab",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_x10_north",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_x10_south",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_x11_front",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_x14_north",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_x14_south",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_x15_north",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_x15_south",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_x17_boh_north",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_x17_boh_south",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_x17_dining_north",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_x17_dining_south",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_x5_front",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_z13_east",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_z13_mid",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_z13_pass_segment",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 16,
+      "faces": 12
+    },
+    {
+      "object": "int_z13_west",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_z5_mid",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_z5_rec_left",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_z5_rest_mid",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_z5_right",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_z5_west",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "kitchen_counter_island",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "kitchen_counter_north",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "kitchen_service_counter",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "office_desk",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "reception_back_wall_panel",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "reception_counter",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "rest_partition_x25",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "rest_partition_z39_left",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "rest_partition_z39_mid",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "rest_partition_z39_right",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "storage_shelving",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T01",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T01_base",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T01_clearance",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T02",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T02_base",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T02_clearance",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T03",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T03_base",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T03_clearance",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T04",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T04_base",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T04_clearance",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T05",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T05_base",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T05_clearance",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T06",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T06_base",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T06_clearance",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T07",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T07_base",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T07_clearance",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T08",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T08_base",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T08_clearance",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T09",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T09_base",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T09_clearance",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T10",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T10_base",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T10_clearance",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T11",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T11_base",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T11_clearance",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T12",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T12_base",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T12_clearance",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "waiting_bench",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "waiting_table",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "wall_ext_east",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 41,
+      "faces": 28
+    },
+    {
+      "object": "wall_ext_north",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 16,
+      "faces": 10
+    },
+    {
+      "object": "wall_ext_south",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 61,
+      "faces": 38
+    },
+    {
+      "object": "wall_ext_west",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "wc1_basin",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "wc1_toilet",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "wc2_basin",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "wc2_toilet",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    }
+  ],
+  "cleanup_performed": [],
+  "after_cleanup": [
+    {
+      "object": "D-ENT-01_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-EXT-02_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-EXT-03_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-INT-04_post_10.5",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-INT-04_post_7.5",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-INT-04_post_8.5",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-INT-04_post_9.5",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-INT-04_screen_panel_1",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-INT-04_screen_panel_3",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-INT-05_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-INT-06_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-INT-07_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-INT-08_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-INT-09_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-INT-10_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-INT-11_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-INT-12_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "D-INT-13_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "W-01_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "W-02_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "W-03_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "W-04_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "W-05_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "W-06_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "W-07_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "W-08_frame",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "ceiling_slab_blockout",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T01_01",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T01_02",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T02_01",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T02_02",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T03_01",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T03_02",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T03_03",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T03_04",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T04_01",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T04_02",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T04_03",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T04_04",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T05_01",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T05_02",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T05_03",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T05_04",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T06_01",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T06_02",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T06_03",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T06_04",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T07_01",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T07_02",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T07_03",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T07_04",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T08_01",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T08_02",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T08_03",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T08_04",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T09_01",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T09_02",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T09_03",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T09_04",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T10_01",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T10_02",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T10_03",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T10_04",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T11_01",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T11_02",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T11_03",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T11_04",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T11_05",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T11_06",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T12_01",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T12_02",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T12_03",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T12_04",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T12_05",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "chair_T12_06",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "floor_slab",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_x10_north",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_x10_south",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_x11_front",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_x14_north",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_x14_south",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_x15_north",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_x15_south",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_x17_boh_north",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_x17_boh_south",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_x17_dining_north",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_x17_dining_south",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_x5_front",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_z13_east",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_z13_mid",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_z13_pass_segment",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 16,
+      "faces": 12
+    },
+    {
+      "object": "int_z13_west",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_z5_mid",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_z5_rec_left",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_z5_rest_mid",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_z5_right",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "int_z5_west",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "kitchen_counter_island",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "kitchen_counter_north",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "kitchen_service_counter",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "office_desk",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "reception_back_wall_panel",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "reception_counter",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "rest_partition_x25",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "rest_partition_z39_left",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "rest_partition_z39_mid",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "rest_partition_z39_right",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "storage_shelving",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T01",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T01_base",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T01_clearance",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T02",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T02_base",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T02_clearance",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T03",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T03_base",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T03_clearance",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T04",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T04_base",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T04_clearance",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T05",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T05_base",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T05_clearance",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T06",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T06_base",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T06_clearance",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T07",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T07_base",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T07_clearance",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T08",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T08_base",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T08_clearance",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T09",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T09_base",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T09_clearance",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T10",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T10_base",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T10_clearance",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T11",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T11_base",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T11_clearance",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T12",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T12_base",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "table_T12_clearance",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "waiting_bench",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "waiting_table",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "wall_ext_east",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 41,
+      "faces": 28
+    },
+    {
+      "object": "wall_ext_north",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 16,
+      "faces": 10
+    },
+    {
+      "object": "wall_ext_south",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 61,
+      "faces": 38
+    },
+    {
+      "object": "wall_ext_west",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "wc1_basin",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "wc1_toilet",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "wc2_basin",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    },
+    {
+      "object": "wc2_toilet",
+      "non_manifold_edges": 0,
+      "loose_verts": 0,
+      "verts": 8,
+      "faces": 6
+    }
+  ],
+  "remaining_artifacts": []
+}

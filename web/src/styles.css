@@ -1,0 +1,60 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0d0f12;
+  color: #e8e8e8;
+}
+.app {
+  min-height: 100vh;
+}
+.topbar {
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: #16181d;
+}
+.topbar button {
+  background: #2a2f36;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+.page {
+  padding: 16px;
+}
+.book {
+  display: flex;
+  gap: 16px;
+}
+.viewport {
+  flex: 1;
+}
+.panel {
+  width: 280px;
+  background: #16181d;
+  padding: 12px;
+}
+label {
+  display: block;
+  margin: 8px 0;
+}
+input, select {
+  width: 100%;
+  margin-top: 4px;
+  padding: 6px;
+}
+button {
+  margin-top: 8px;
+  padding: 8px 14px;
+  background: #3a4a5a;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+.error {
+  color: #ff6b6b;
+}

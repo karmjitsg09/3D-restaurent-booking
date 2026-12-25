@@ -1,0 +1,22 @@
+{
+  "stage": "stage-2-blockout",
+  "footprint_m": {
+    "x": 25.0,
+    "z": 18.0
+  },
+  "wall_height_m": 3.6,
+  "wall_thickness_m": {
+    "exterior": 0.2,
+    "interior": 0.12
+  },
+  "approved": {
+    "D-INT-01_width": 3.0,
+    "D-INT-04_width": 3.0,
+    "D-INT-06_width": 2.0,
+    "zone_j": "BOH Corridor / Staff Support",
+    "tables": 12,
+    "seats": 48
+  },
+  "table_count": 12,
+  "seat_total": 48
+}
