@@ -1,0 +1,83 @@
+{
+  "stage": "stage-3-pbr-effects",
+  "sky": {
+    "sunElevationDeg": 32,
+    "sunRotationDeg": 155,
+    "turbidity": 5.0,
+    "rayleigh": 1.4,
+    "mieCoefficient": 0.008,
+    "mieDirectionalG": 0.84,
+    "sunPosition": [
+      18,
+      22,
+      14
+    ]
+  },
+  "waterSurfaces": [
+    "water_surface",
+    "water_surface_indoor"
+  ],
+  "volumetricShafts": [
+    {
+      "name": "VOL_shaft_vol_south_1",
+      "start": [
+        16.7,
+        0.35,
+        1.85
+      ],
+      "end": [
+        16.7,
+        8.5,
+        0.35
+      ],
+      "radiusStart": 0.14,
+      "radiusEnd": 1.15
+    },
+    {
+      "name": "VOL_shaft_vol_south_2",
+      "start": [
+        21.9,
+        0.35,
+        1.85
+      ],
+      "end": [
+        21.3,
+        8.0,
+        0.35
+      ],
+      "radiusStart": 0.14,
+      "radiusEnd": 1.15
+    },
+    {
+      "name": "VOL_shaft_vol_east_1",
+      "start": [
+        24.8,
+        7.5,
+        1.85
+      ],
+      "end": [
+        17.0,
+        8.5,
+        0.4
+      ],
+      "radiusStart": 0.14,
+      "radiusEnd": 1.15
+    }
+  ],
+  "instancedFoliageCount": 99,
+  "gpuInstancing": false,
+  "shadowMap": {
+    "enabled": true,
+    "size": 2048
+  },
+  "features": [
+    "noise_displacement",
+    "procedural_modelling",
+    "instanced_foliage",
+    "pbr_material",
+    "shadow_mapping",
+    "water_shader",
+    "volumetric_light",
+    "sky_lighting"
+  ]
+}

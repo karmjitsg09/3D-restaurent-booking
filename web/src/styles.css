@@ -32,6 +32,10 @@ body {
 }
 .viewport {
   flex: 1;
+  height: min(72vh, 700px);
+  min-height: 480px;
+  position: relative;
+  overflow: hidden;
 }
 .panel {
   width: 280px;

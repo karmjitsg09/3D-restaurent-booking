@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
-import { Canvas } from '@react-three/fiber';
-import { OrbitControls, useGLTF } from '@react-three/drei';
+import { Canvas, useFrame } from '@react-three/fiber';
+import { OrbitControls } from '@react-three/drei';
+import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+import SceneEffects, { applyStage3ToModel, useStage3Manifest } from '../components/SceneEffects.jsx';
 import { api, getToken } from '../api.js';
 
 const SLOTS = [];
@@ -25,13 +27,26 @@ function setTableHighlight(mats, isSel, isHover) {
   });
 }
 
-function Model({ hovered, selected, onHover, onSelect }) {
-  const { gltf } = useGLTF({ path: '/models/restaurant.glb' });
+function Model({ hovered, selected, onHover, onSelect, manifest }) {
+  const [scene, setScene] = useState(null);
+  const [tableObjects, setTableObjects] = useState([]);
   const meshByName = useRef({});
+  const waterMat = useRef(null);
 
   useEffect(() => {
-    if (!gltf) return;
-    gltf.scene.traverse((obj) => {
+    let live = true;
+    new GLTFLoader().load(
+      '/models/restaurant.glb',
+      (gltf) => { if (live) setScene(gltf.scene); },
+      undefined,
+      (err) => console.error('Could not load restaurant GLB:', err)
+    );
+    return () => { live = false; };
+  }, []);
+
+  useEffect(() => {
+    if (!scene) return;
+    scene.traverse((obj) => {
       if (!obj.isMesh) return;
       let n = obj.name || '';
       if (!n) {
@@ -47,21 +62,49 @@ function Model({ hovered, selected, onHover, onSelect }) {
       obj.onPointerOver = (e) => { e.stopPropagation(); onHover(name); };
       obj.onClick = (e) => { e.stopPropagation(); onSelect(name); };
     });
-  }, [gltf, onHover, onSelect]);
+    setTableObjects(Object.entries(meshByName.current).map(([name, obj]) => ({ name, obj })));
+  }, [scene]);
+
+  // Stage 3: enable shadows on all GLB meshes and override water with GLSL shader
+  useEffect(() => {
+    if (!scene) return;
+    waterMat.current = applyStage3ToModel(scene, manifest);
+    return () => {
+      waterMat.current?.dispose();
+      waterMat.current = null;
+    };
+  }, [scene, manifest]);
+
+  useFrame(({ clock }) => {
+    if (waterMat.current) waterMat.current.uniforms.uTime.value = clock.elapsedTime;
+  });
 
   useEffect(() => {
-    if (!gltf) return;
+    if (!scene) return;
     Object.values(meshByName.current).forEach((obj) => {
       const mats = Array.isArray(obj.material) ? obj.material : (obj.material ? [obj.material] : []);
       setTableHighlight(mats, obj.userData.tableName === selected, obj.userData.tableName === hovered);
     });
-  }, [hovered, selected, gltf]);
+  }, [hovered, selected, scene]);
 
-  if (!gltf) return null;
-  return <primitive object={gltf.scene} />;
+  if (!scene) return null;
+  return (
+    <>
+      <primitive object={scene} />
+      {tableObjects.map(({ name, obj }) => (
+        <primitive
+          key={name}
+          object={obj}
+          onPointerOver={(e) => { e.stopPropagation(); onHover(name); }}
+          onClick={(e) => { e.stopPropagation(); onSelect(name); }}
+        />
+      ))}
+    </>
+  );
 }
 
 export default function Book({ go, token }) {
+  const manifest = useStage3Manifest();
   const [date, setDate] = useState('2030-01-01');
   const [slot, setSlot] = useState(SLOTS[0]);
   const [guests, setGuests] = useState(2);
@@ -85,14 +128,11 @@ export default function Book({ go, token }) {
   return (
     <div className="book">
       <div className="viewport">
-        <Canvas camera={{ position: [12.5, 16, 18] }} dpr={[1, 2]}>
+        <Canvas shadows="soft" camera={{ position: [12.5, 15, 16], fov: 38, far: 5000 }} dpr={[1, 2]}>
           <color attach="background" args={['#0d0f12']} />
-          <ambientLight intensity={0.4} />
-          <pointLight position={[10, 10, 10]} intensity={1.2} decay={2} />
-          <pointLight position={[-10, 5, 10]} intensity={0.8} decay={2} />
-          <hemisphereLight intensity={0.3} groundColor="#1a1a2e" skyColor="#4a4a6a" />
-          <Model hovered={hovered} selected={selected} onHover={onHover} onSelect={onSelect} />
-          <OrbitControls />
+          <SceneEffects manifest={manifest} />
+          <Model hovered={hovered} selected={selected} onHover={onHover} onSelect={onSelect} manifest={manifest} />
+          <OrbitControls target={[12.5, 0.8, -8]} />
         </Canvas>
         <p>Hover or click a table mesh (names table_T01..table_T12) to select it.</p>
       </div>

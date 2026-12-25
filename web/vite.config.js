@@ -3,6 +3,9 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
+  optimizeDeps: {
+    include: ['three/examples/jsm/loaders/GLTFLoader.js'],
+  },
   build: {
     rollupOptions: {
       output: {
