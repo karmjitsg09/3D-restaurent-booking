@@ -85,8 +85,12 @@ export default function Book({ go, token }) {
   return (
     <div className="book">
       <div className="viewport">
-        <Canvas camera={{ position: [12.5, -20, 3] }} dpr={[1, 2]}>
+        <Canvas camera={{ position: [12.5, 16, 18] }} dpr={[1, 2]}>
           <color attach="background" args={['#0d0f12']} />
+          <ambientLight intensity={0.4} />
+          <pointLight position={[10, 10, 10]} intensity={1.2} decay={2} />
+          <pointLight position={[-10, 5, 10]} intensity={0.8} decay={2} />
+          <hemisphereLight intensity={0.3} groundColor="#1a1a2e" skyColor="#4a4a6a" />
           <Model hovered={hovered} selected={selected} onHover={onHover} onSelect={onSelect} />
           <OrbitControls />
         </Canvas>
