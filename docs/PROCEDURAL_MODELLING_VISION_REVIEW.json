@@ -1,0 +1,23 @@
+{
+  "review_date": "2026-12-26",
+  "model": "google/gemini-flash-lite-latest (vision-capable, read tool on actual PNG files)",
+  "cross_check_model": "google/gemini-3.8-flash (confirmed loaded and viewed all 3 final PNGs via read tool)",
+  "images_actually_viewed": [
+    "CB_TOP_DOWN_CITY_BLOCK.png",
+    "CB_STREET_LEVEL_CAFE.png",
+    "CB_45_DEGREE_ARCHITECTURAL.png"
+  ],
+  "image_directory": "renders/procedural_city_block",
+  "passes": {
+    "first_pass_archived": {
+      "directory": "renders/procedural_city_block/first_pass",
+      "finding": "Severe overexposure and black/chromatic clipping artifacts around the café and reflecting pool caused by legacy Stage 3 Lighting collection (2 extra suns + 1600-2200 W spots) plus Nishita sun disc remaining active alongside LIGHTING_DAY."
+    },
+    "corrected_final": {
+      "directory": "renders/procedural_city_block",
+      "fix": "Isolated legacy Lighting/CAFE_LIGHTING collections and volumetric shafts, disabled Nishita sun disc, exposure 0.0, Cycles sample_clamp_direct=20 / clamp_indirect=8.",
+      "finding": "Balanced daylight exposure, readable 3D signage, clean shadows, no black/chromatic artifacts; remaining issues are surface flatness, low-poly foliage, opaque/flat pool water, sparse roof clutter."
+    }
+  },
+  "report": "docs/PROCEDURAL_MODELLING_REVIEW.md"
+}

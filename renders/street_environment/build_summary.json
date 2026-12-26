@@ -1,0 +1,78 @@
+{
+  "objects": 660,
+  "meshes": 608,
+  "verts": 96959,
+  "polys": 83122,
+  "materials": 57,
+  "tables_preserved": true,
+  "chairs_preserved": true,
+  "trees": 12,
+  "planter_foliage": 19,
+  "gn_modifier": "GN_StreetFoliage",
+  "render_stats": {
+    "STREET_ESTABLISHING_CAMERA": {
+      "preset": "DAYTIME",
+      "bytes": 1355565,
+      "seconds": 27.67
+    },
+    "CAFE_FRONT_CAMERA": {
+      "preset": "DAYTIME",
+      "bytes": 1170620,
+      "seconds": 11.86
+    },
+    "CAFE_45_DEGREE_CAMERA": {
+      "preset": "DAYTIME",
+      "bytes": 1384443,
+      "seconds": 11.67
+    },
+    "CAFE_ENTRANCE_CAMERA": {
+      "preset": "DAYTIME",
+      "bytes": 1203175,
+      "seconds": 5.34
+    },
+    "STREET_LEVEL_CAMERA": {
+      "preset": "DAYTIME",
+      "bytes": 1170325,
+      "seconds": 6.87
+    },
+    "CAFE_INTERIOR_CAMERA": {
+      "preset": "DAYTIME",
+      "bytes": 1019147,
+      "seconds": 6.32
+    },
+    "AERIAL_CAMERA": {
+      "preset": "DAYTIME",
+      "bytes": 1275861,
+      "seconds": 4.76
+    },
+    "NIGHT_STREET_CAMERA": {
+      "preset": "NIGHT",
+      "bytes": 1404836,
+      "seconds": 15.99
+    },
+    "HERO_DAY_cycles.png": {
+      "preset": "DAYTIME",
+      "bytes": 1211631,
+      "seconds": 15.11
+    },
+    "HERO_NIGHT_cycles.png": {
+      "preset": "NIGHT",
+      "bytes": 1348666,
+      "seconds": 15.17
+    }
+  },
+  "glb": {
+    "bytes": 5533864,
+    "nodes": 485,
+    "meshes": 387,
+    "materials": 48,
+    "extensions": [
+      "KHR_materials_clearcoat",
+      "KHR_materials_transmission",
+      "KHR_materials_emissive_strength",
+      "KHR_materials_ior"
+    ]
+  },
+  "backup_blend": "E:\\cafe 3d booking application\\blender\\backups\\restaurant_stage2_blockout.pre-street-env.20261226_104348.blend",
+  "seconds": 198.9
+}

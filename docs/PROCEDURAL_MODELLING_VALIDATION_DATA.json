@@ -1,0 +1,116 @@
+{
+  "total": 20,
+  "passed": 20,
+  "failed": 0,
+  "partial": 0,
+  "not_tested": 0,
+  "results": [
+    {
+      "check": "12 tables preserved (names + positions)",
+      "status": "PASS",
+      "detail": "all 12 exact"
+    },
+    {
+      "check": "48 chairs preserved",
+      "status": "PASS",
+      "detail": "48 chairs"
+    },
+    {
+      "check": "25 x 18 m caf\u00e9 footprint",
+      "status": "PASS",
+      "detail": "X 0.00..25.00, Y 0.00..18.00"
+    },
+    {
+      "check": "3.6 m exterior wall height",
+      "status": "PASS",
+      "detail": "3.600 m"
+    },
+    {
+      "check": "0.20 m exterior wall thickness",
+      "status": "PASS",
+      "detail": "0.200 m"
+    },
+    {
+      "check": "approved doors + 8 windows preserved",
+      "status": "PASS",
+      "detail": "all present"
+    },
+    {
+      "check": "D-INT-04 screen + 0.92 m pass-through",
+      "status": "PASS",
+      "detail": "objects=6, gap=0.920 m"
+    },
+    {
+      "check": "1. caf\u00e9 canopy / 3D signage / storefront windows / reflecting-pool terrace",
+      "status": "PASS",
+      "detail": "canopy=True, 3D_sign=True, windows=True, pool=True"
+    },
+    {
+      "check": "2. three-story building behind caf\u00e9",
+      "status": "PASS",
+      "detail": "storeys=3, Y=21.5..33.5"
+    },
+    {
+      "check": "3. two-storey commercial building on left",
+      "status": "PASS",
+      "detail": "storeys=2, X=-15.0..-0.4"
+    },
+    {
+      "check": "4. surrounding commercial buildings east + south",
+      "status": "PASS",
+      "detail": "east_offices + south_west + south_east + south_corner"
+    },
+    {
+      "check": "5. intersecting two-lane roads + lane markings + crosswalks",
+      "status": "PASS",
+      "detail": "32 road objects, 1 crosswalk objects"
+    },
+    {
+      "check": "6. grid-tiled sidewalks, benches & flower planters",
+      "status": "PASS",
+      "detail": "benches=5, planters=29, flower_meshes=4"
+    },
+    {
+      "check": "7. low-poly trees, L-shaped streetlamps, bollards & bins",
+      "status": "PASS",
+      "detail": "trees=12, lamps=9, L_asset=True, bollards=True, bins=6"
+    },
+    {
+      "check": "8. rooftop HVAC units & architectural details",
+      "status": "PASS",
+      "detail": "3 HVAC detail meshes, 6 building metalwork/HVAC meshes"
+    },
+    {
+      "check": "no new geometry inside caf\u00e9 interior",
+      "status": "PASS",
+      "detail": "clear"
+    },
+    {
+      "check": "D-ENT-01 approach unobstructed",
+      "status": "PASS",
+      "detail": "clear"
+    },
+    {
+      "check": "3 required rendered views generated",
+      "status": "PASS",
+      "detail": "3/3 in E:\\cafe 3d booking application\\renders\\procedural_city_block"
+    },
+    {
+      "check": "renders non-blank (numeric variance)",
+      "status": "PASS",
+      "detail": "3/3 non-blank"
+    },
+    {
+      "check": "visual quality inspected by vision-capable model",
+      "status": "PASS",
+      "detail": "google/gemini-flash-lite-latest (vision-capable, read tool on actual PNG files) viewed 3/3 renders; see docs/PROCEDURAL_MODELLING_REVIEW.md"
+    }
+  ],
+  "scene": {
+    "objects": 697,
+    "meshes": 642,
+    "verts": 113445,
+    "polys": 98777,
+    "materials": 62
+  }
+}

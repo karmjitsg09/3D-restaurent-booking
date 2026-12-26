@@ -1,0 +1,192 @@
+{
+  "total": 35,
+  "passed": 33,
+  "failed": 0,
+  "partial": 1,
+  "not_tested": 1,
+  "results": [
+    {
+      "check": "12 tables preserved (names + positions)",
+      "status": "PASS",
+      "detail": "all 12 exact"
+    },
+    {
+      "check": "48 chairs preserved",
+      "status": "PASS",
+      "detail": "48 chairs"
+    },
+    {
+      "check": "building footprint 25 x 18 m",
+      "status": "PASS",
+      "detail": "X 0.00..25.00, Y 0.00..18.00"
+    },
+    {
+      "check": "exterior wall height 3.6 m",
+      "status": "PASS",
+      "detail": "3.600 m"
+    },
+    {
+      "check": "entrance / exits / 8 windows preserved",
+      "status": "PASS",
+      "detail": "all present"
+    },
+    {
+      "check": "D-INT-04 screen + 0.92 m pass-through",
+      "status": "PASS",
+      "detail": "objects=6, clear gap between posts=0.920 m"
+    },
+    {
+      "check": "no environmental geometry inside restaurant interior",
+      "status": "PASS",
+      "detail": "clear"
+    },
+    {
+      "check": "entrance D-ENT-01 approach unobstructed",
+      "status": "PASS",
+      "detail": "clear"
+    },
+    {
+      "check": "suggested collections present",
+      "status": "PARTIAL",
+      "detail": "8/10; missing=['CAFE_INTERIOR', 'BACKGROUND_ENVIRONMENT']"
+    },
+    {
+      "check": "scene geometry stats",
+      "status": "PASS",
+      "detail": "660 objects, 608 meshes, 96959 verts, 83122 polys"
+    },
+    {
+      "check": "noise displacement sources",
+      "status": "PASS",
+      "detail": "['TEX_DISP_asphalt', 'TEX_DISP_canopy', 'TEX_DISP_foliage']"
+    },
+    {
+      "check": "instanced foliage (linked duplicates + GN)",
+      "status": "PASS",
+      "detail": "91 instances over 5 shared meshes, 2 GN host(s)"
+    },
+    {
+      "check": "PBR material library",
+      "status": "PASS",
+      "detail": "52 Principled BSDF materials / 54 total"
+    },
+    {
+      "check": "clear architectural glass",
+      "status": "PASS",
+      "detail": "transmission=0.92"
+    },
+    {
+      "check": "water shader (IOR + transmission)",
+      "status": "PASS",
+      "detail": "IOR=1.333, transmission=0.80"
+    },
+    {
+      "check": "shallow puddles integrated in road",
+      "status": "PASS",
+      "detail": "3 puddles"
+    },
+    {
+      "check": "Nishita sky texture",
+      "status": "PASS",
+      "detail": "1 Nishita nodes"
+    },
+    {
+      "check": "lighting preset LIGHTING_DAY",
+      "status": "PASS",
+      "detail": "2 lights"
+    },
+    {
+      "check": "lighting preset LIGHTING_GOLDEN",
+      "status": "PASS",
+      "detail": "2 lights"
+    },
+    {
+      "check": "lighting preset LIGHTING_NIGHT",
+      "status": "PASS",
+      "detail": "8 lights"
+    },
+    {
+      "check": "lighting preset CAFE_LIGHTING",
+      "status": "PASS",
+      "detail": "11 lights"
+    },
+    {
+      "check": "EEVEE shadow mapping configured",
+      "status": "PASS",
+      "detail": "engine=BLENDER_EEVEE_NEXT, shadows=True, samples=64"
+    },
+    {
+      "check": "subtle volumetric atmosphere",
+      "status": "PASS",
+      "detail": "density=0.0012000000569969416"
+    },
+    {
+      "check": "8 required cameras exist",
+      "status": "PASS",
+      "detail": "all present"
+    },
+    {
+      "check": "default presentation camera",
+      "status": "PASS",
+      "detail": "STREET_ESTABLISHING_CAMERA"
+    },
+    {
+      "check": "camera clipping",
+      "status": "PASS",
+      "detail": "clip_end >= 100 m"
+    },
+    {
+      "check": "no floating trees / planter vegetation",
+      "status": "PASS",
+      "detail": "grounded"
+    },
+    {
+      "check": "GLB binary valid",
+      "status": "PASS",
+      "detail": "5533864 bytes, nodes=485, meshes=387, materials=48, ext=['KHR_materials_clearcoat', 'KHR_materials_transmission', 'KHR_materials_emissive_strength', 'KHR_materials_ior']"
+    },
+    {
+      "check": "GLB preserves all 12 table nodes + positions",
+      "status": "PASS",
+      "detail": "all 12 exact"
+    },
+    {
+      "check": "GLB self-contained (no external textures)",
+      "status": "PASS",
+      "detail": "embedded"
+    },
+    {
+      "check": "GLB excludes hidden asset sources",
+      "status": "PASS",
+      "detail": "clean"
+    },
+    {
+      "check": "required render images generated",
+      "status": "PASS",
+      "detail": "10 PNGs in E:\\cafe 3d booking application\\renders\\street_environment"
+    },
+    {
+      "check": "renders non-blank (numeric variance)",
+      "status": "PASS",
+      "detail": "10/10 non-blank"
+    },
+    {
+      "check": "rendered visually by this model",
+      "status": "NOT TESTED",
+      "detail": "NOT VISUALLY VERIFIED \u2014 model cannot read image input"
+    },
+    {
+      "check": "original .blend intact + timestamped backup",
+      "status": "PASS",
+      "detail": "original=4169522 B, backups=['restaurant_stage2_blockout.pre-street-env.20261226_104348.blend']"
+    }
+  ],
+  "scene": {
+    "objects": 660,
+    "meshes": 608,
+    "verts": 96959,
+    "polys": 83122,
+    "materials": 54,
+    "engine": "BLENDER_EEVEE_NEXT"
+  }
+}
